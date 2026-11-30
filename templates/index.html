@@ -1,0 +1,93 @@
+
+{% extends "base.html" %}
+
+{% block title %}CampusMind | Smart Campus{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="eyebrow">SMART CAMPUS MANAGEMENT</span>
+
+        <h1>
+            A Better Campus
+            <span>Starts With You.</span>
+        </h1>
+
+        <p>
+            Report campus problems, track their progress,
+            and help create a smarter learning environment
+            with AI-powered CampusMind.
+        </p>
+
+        <div class="hero-actions">
+            <a href="/report" class="btn btn-primary">
+                Report an Issue
+            </a>
+
+            <a href="/dashboard" class="btn btn-secondary">
+                View Dashboard
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-card">
+        <div class="card-heading">
+            <span>Campus Overview</span>
+            <span class="live-dot">● Live</span>
+        </div>
+
+        <div class="stat">
+            <span>Total Complaints</span>
+            <strong>{{ total }}</strong>
+        </div>
+
+        <div class="stat">
+            <span>Pending Issues</span>
+            <strong>{{ pending }}</strong>
+        </div>
+
+        <div class="stat">
+            <span>Resolved Issues</span>
+            <strong>{{ resolved }}</strong>
+        </div>
+
+        <div class="ai-note">
+            ✦ Powered by intelligent complaint analysis
+        </div>
+    </div>
+
+</section>
+
+<section class="features">
+
+    <h2>Everything Your Campus Needs</h2>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <span>📝</span>
+            <h3>Easy Reporting</h3>
+            <p>Submit campus problems in seconds.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🤖</span>
+            <h3>AI Analysis</h3>
+            <p>Automatically categorize complaints.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>📊</span>
+            <h3>Smart Dashboard</h3>
+            <p>Monitor and manage campus issues.</p>
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

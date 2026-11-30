@@ -1,0 +1,56 @@
+
+{% extends "base.html" %}
+
+{% block title %}Report Issue | CampusMind{% endblock %}
+
+{% block content %}
+
+<section class="form-section">
+
+    <div class="section-heading">
+        <span class="eyebrow">STUDENT PORTAL</span>
+        <h1>Report a Campus Issue</h1>
+        <p>Tell us what's wrong. We'll help get it resolved.</p>
+    </div>
+
+    <form method="POST" class="report-form">
+
+        <label>Issue Title</label>
+        <input
+            type="text"
+            name="title"
+            placeholder="Example: Projector not working"
+            maxlength="100"
+            required
+        >
+
+        <label>Campus Location</label>
+        <select name="location" required>
+            <option value="">Select location</option>
+            <option>Computer Lab</option>
+            <option>Classroom</option>
+            <option>Library</option>
+            <option>Cafeteria</option>
+            <option>Washroom</option>
+            <option>Parking Area</option>
+            <option>Other</option>
+        </select>
+
+        <label>Describe the Problem</label>
+        <textarea
+            name="description"
+            rows="6"
+            maxlength="2000"
+            placeholder="Explain what happened..."
+            required
+        ></textarea>
+
+        <button type="submit" class="btn btn-primary full-width">
+            Submit Complaint →
+        </button>
+
+    </form>
+
+</section>
+
+{% endblock %}
